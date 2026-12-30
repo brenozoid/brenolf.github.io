@@ -4,7 +4,7 @@
 
 ## Profile
 - [Personal website](https://breno.io/): Interactive illustrated portrait, brief bio, and contact links. The About Breno section is readable without JavaScript.
-- [GitHub](https://github.com/brenolf): Open-source projects and code.
+- [GitHub](https://github.com/brenozoid): Open-source projects and code.
 - [LinkedIn](https://www.linkedin.com/in/brenolf/): Professional profile.
 - [Bluesky](https://bsky.app/profile/breno.io) and [X](https://x.com/brenozoid): Social profiles.
 
